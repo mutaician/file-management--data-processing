@@ -1,0 +1,7 @@
+[2025-11-03 14:05:43] records_2025-11-03.txt created and archived successfully.
+[2025-11-03 14:14:05] Error: Destination path '/home/mutaician/codes/scripting-class/file-management--data-processing/StudentFiles/Archive/backup_records_2025-11-03.txt' already exists
+[2025-11-03 14:20:24] records_2025-11-03.txt created and archived successfully.
+[2025-11-03 14:29:35] records_2025-11-03.txt created at 2025-11-03 14:29:35 and archived successfully.
+[2025-11-03 14:30:01] Attempted to delete backup_records_2025-11-03_20251103142935.txt but file not found.
+[2025-11-03 14:33:47] records_2025-11-03.txt created at 2025-11-03 14:33:47 and archived successfully.
+[2025-11-03 14:34:26] Archive/backup_records_2025-11-03_20251103143347.txt deleted successfully.
